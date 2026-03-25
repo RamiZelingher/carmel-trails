@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>שביל נחל גלים — שבילי הכרמל</title>
+
+  <!-- Bootstrap 5 RTL -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" />
+  <!-- עיצוב מותאם -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== ניווט ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🌿 שבילי הכרמל</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              style="border-color:#b7e4c7">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">דף הבית</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#flowers-section">פרחים</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+
+    <!-- ===== כותרת שביל ===== -->
+    <div class="d-flex align-items-center gap-3 mb-4 flex-wrap">
+      <a href="index.html" class="btn btn-outline-secondary btn-sm">→ חזרה לרשימה</a>
+      <h1 class="mb-0">שביל נחל גלים</h1>
+      <span class="badge-difficulty difficulty-easy fs-6">קל</span>
+    </div>
+
+    <!-- ===== תמונה ראשית ===== -->
+    <img src="images/shvil-1/cover.jpg"
+         alt="תמונת נחל גלים"
+         onerror="this.src='https://placehold.co/1200x450/2d6a4f/white?text=שביל+נחל+גלים'"
+         class="img-fluid rounded-3 mb-4 w-100"
+         style="max-height:420px; object-fit:cover" />
+
+    <div class="row g-5">
+
+      <!-- ===== עמודה ראשית — תיאור ===== -->
+      <div class="col-lg-8">
+
+        <!-- תיבת מידע -->
+        <div class="trail-info-box">
+          <div class="row text-center g-2">
+            <div class="col-4">
+              <div class="fw-bold">📏 אורך</div>
+              <div>3.5 ק"מ</div>
+            </div>
+            <div class="col-4">
+              <div class="fw-bold">⏱ זמן</div>
+              <div>1.5 שעות</div>
+            </div>
+            <div class="col-4">
+              <div class="fw-bold">📈 עלייה</div>
+              <div>80 מ'</div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h4 mb-3">על השביל</h2>
+        <p>
+          שביל נחל גלים הוא אחד השבילים היפים והנגישים ביותר בכרמל.
+          המסלול מתחיל בכניסה לנחל ומטייל לאורך אפיק מוצל עם עצי אלון, אלה ושיטה.
+        </p>
+        <p>
+          לאורך הדרך ניתן לשמוע את קול המים בעונת הגשמים, לצפות בציפורים כגון
+          קיכלי ואמנון — ולהנות ממגוון פרחי בר בצבעים עזים באביב.
+        </p>
+        <p>
+          השביל מתאים למשפחות עם ילדים ואינו דורש ציוד מיוחד.
+          מומלץ לצאת בבוקר מוקדם כדי להימנע מהחום.
+        </p>
+
+        <!-- פרחים שניתן לפגוש -->
+        <h2 class="h4 mt-4 mb-3">פרחים בשביל</h2>
+        <ul class="list-unstyled">
+          <li>🌺 כלנית מצויה</li>
+          <li>🌼 נורית אסייתית</li>
+          <li>🌸 רקפת מצויה (בחורף)</li>
+          <li>💜 חצב מצוי (בסתיו)</li>
+        </ul>
+      </div>
+
+      <!-- ===== עמודה צדדית — מפה ומידע נוסף ===== -->
+      <div class="col-lg-4">
+        <div class="card border-0 shadow-sm p-3 mb-4">
+          <h3 class="h6 fw-bold mb-3">מידע נוסף</h3>
+          <ul class="list-unstyled small text-muted mb-0">
+            <li class="mb-2">🚗 חניה: כביש 672 ליד שלט נחל גלים</li>
+            <li class="mb-2">🐾 כלבים: מותרים ברצועה</li>
+            <li class="mb-2">💧 מים: אין בדרך — הכניסו מהבית</li>
+            <li class="mb-2">🗓 עונה מומלצת: אביב וחורף</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== גלריית תמונות ===== -->
+    <h2 class="h4 mt-5 mb-4">תמונות מהשביל</h2>
+    <div class="row g-3 gallery-grid">
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo1.jpg"
+             alt="תמונה 1 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/40916c/white?text=תמונה+1'" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo2.jpg"
+             alt="תמונה 2 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/52b788/white?text=תמונה+2'" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo3.jpg"
+             alt="תמונה 3 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/74c69d/white?text=תמונה+3'" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo4.jpg"
+             alt="תמונה 4 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/95d5b2/white?text=תמונה+4'" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo5.jpg"
+             alt="תמונה 5 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/b7e4c7/2d6a4f?text=תמונה+5'" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="images/shvil-1/photo6.jpg"
+             alt="תמונה 6 — שביל נחל גלים"
+             onerror="this.src='https://placehold.co/600x450/d8f3dc/2d6a4f?text=תמונה+6'" />
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== פוטר ===== -->
+  <footer>
+    <p>© 2025 שבילי הכרמל &nbsp;|&nbsp; כל הזכויות שמורות לרמי זלינגר</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <!-- קוד מותאם -->
+  <script src="js/main.js"></script>
+</body>
+</html>

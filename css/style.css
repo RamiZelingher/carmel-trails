@@ -1,0 +1,157 @@
+/* ===== כללי ===== */
+body {
+  direction: rtl;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f5f0;
+  color: #2c2c2c;
+}
+
+/* ===== ניווט ===== */
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar {
+  background-color: #2d6a4f !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  color: #b7e4c7 !important;
+}
+
+/* ===== כותרת ראשית (Hero) ===== */
+.hero {
+  background: linear-gradient(135deg, #2d6a4f 0%, #52b788 100%);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  opacity: 0.9;
+}
+
+/* ===== כרטיסיות שבילים ===== */
+.trail-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+  background: #fff;
+}
+
+.trail-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.trail-card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.trail-card .card-body {
+  padding: 16px;
+}
+
+.trail-card .card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2d6a4f;
+}
+
+.badge-difficulty {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.difficulty-easy   { background-color: #b7e4c7; color: #1b4332; }
+.difficulty-medium { background-color: #ffe08a; color: #7a4f00; }
+.difficulty-hard   { background-color: #ffb3b3; color: #7a0000; }
+
+/* ===== מידע שביל (אייקונים) ===== */
+.trail-meta span {
+  margin-left: 14px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== כפתור ===== */
+.btn-trail {
+  background-color: #2d6a4f;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-trail:hover {
+  background-color: #1b4332;
+  color: #fff;
+}
+
+/* ===== גלריית פרחים (דף הבית) ===== */
+.flowers-preview img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.flowers-preview img:hover {
+  transform: scale(1.04);
+}
+
+/* ===== דף שביל — גלריה ===== */
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.gallery-grid img:hover {
+  opacity: 0.85;
+}
+
+/* ===== תיאור שביל ===== */
+.trail-info-box {
+  background: #e9f5ee;
+  border-right: 5px solid #2d6a4f;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+/* ===== פוטר ===== */
+footer {
+  background-color: #1b4332;
+  color: #b7e4c7;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}

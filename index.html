@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>שבילי הכרמל</title>
+
+  <!-- Bootstrap 5 RTL -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" />
+  <!-- עיצוב מותאם -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== ניווט ===== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🌿 שבילי הכרמל</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              style="border-color:#b7e4c7">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">דף הבית</a></li>
+          <li class="nav-item"><a class="nav-link" href="#flowers-section">פרחים</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== כותרת ראשית ===== -->
+  <header class="hero">
+    <h1>שבילי הכרמל</h1>
+    <p>גילויי טבע, נוף ופרחים — ממש מסביב לבית</p>
+  </header>
+
+  <!-- ===== רשימת שבילים ===== -->
+  <main class="container mt-5">
+    <h2 class="mb-4">השבילים שלנו</h2>
+    <div class="row g-4">
+
+      <!-- שביל 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card trail-card h-100">
+          <img src="images/shvil-1/cover.jpg"
+               alt="שביל נחל גלים"
+               onerror="this.src='https://placehold.co/600x400/2d6a4f/white?text=שביל+1'" />
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title">שביל נחל גלים</h5>
+              <span class="badge-difficulty difficulty-easy">קל</span>
+            </div>
+            <p class="card-text text-muted flex-grow-1">
+              שביל ציורי לאורך נחל גלים, עם צמחייה ירוקה ופרחי בר לאורך כל הדרך.
+            </p>
+            <div class="trail-meta mb-3">
+              <span>📏 3.5 ק"מ</span>
+              <span>⏱ 1.5 שעות</span>
+            </div>
+            <a href="shvil-1.html" class="btn btn-trail w-100">לפרטי השביל</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- שביל 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card trail-card h-100">
+          <img src="images/shvil-2/cover.jpg"
+               alt="שביל הצוקים"
+               onerror="this.src='https://placehold.co/600x400/52b788/white?text=שביל+2'" />
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title">שביל הצוקים</h5>
+              <span class="badge-difficulty difficulty-medium">בינוני</span>
+            </div>
+            <p class="card-text text-muted flex-grow-1">
+              מסלול עם נוף פנורמי לים, דרך שכבות גיר וסלעי כרמל ייחודיים.
+            </p>
+            <div class="trail-meta mb-3">
+              <span>📏 5 ק"מ</span>
+              <span>⏱ 2.5 שעות</span>
+            </div>
+            <a href="shvil-2.html" class="btn btn-trail w-100">לפרטי השביל</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- כרטיסיית הוספה עתידית -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card trail-card h-100 d-flex align-items-center justify-content-center"
+             style="min-height:260px; border: 2px dashed #b7e4c7; background:#f0faf4">
+          <div class="text-center text-muted p-4">
+            <div style="font-size:2.5rem">➕</div>
+            <p class="mt-2">שביל נוסף בקרוב...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== גלריית פרחים ===== -->
+    <section id="flowers-section" class="mt-5 pt-3">
+      <h2 class="mb-4">פרחים בשבילים</h2>
+      <p class="text-muted mb-4">
+        לאורך השבילים ניתן למצוא מגוון פרחי בר יפהפיים — במיוחד באביב.
+      </p>
+      <div class="row g-3 flowers-preview">
+        <div class="col-6 col-md-3">
+          <img src="images/flowers/flower1.jpg"
+               alt="כלנית"
+               onerror="this.src='https://placehold.co/400x400/d62828/white?text=כלנית'" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/flowers/flower2.jpg"
+               alt="נורית"
+               onerror="this.src='https://placehold.co/400x400/f4a261/white?text=נורית'" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/flowers/flower3.jpg"
+               alt="רקפת"
+               onerror="this.src='https://placehold.co/400x400/e76f51/white?text=רקפת'" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/flowers/flower4.jpg"
+               alt="חצב"
+               onerror="this.src='https://placehold.co/400x400/457b9d/white?text=חצב'" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== פוטר ===== -->
+  <footer>
+    <p>© 2025 שבילי הכרמל &nbsp;|&nbsp; כל הזכויות שמורות לרמי זלינגר</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <!-- קוד מותאם -->
+  <script src="js/main.js"></script>
+</body>
+</html>
